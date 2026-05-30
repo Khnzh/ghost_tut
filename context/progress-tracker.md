@@ -1,15 +1,16 @@
 # Progress Tracker
 Update this file whenever the current phase, active feature, or implementation state changes.
 ## Current Phase
-- Phase 1: Design System Setup
+- Phase 2: Editor Chrome
 ## Current Goal
-- Begin next feature unit.
+- Implement editor navbar and project sidebar shell (Feature 02).
 ## Completed
 - Feature 01: Design System — shadcn/ui initialized (Tailwind 4), Button/Card/Dialog/Input/Tabs/Textarea/ScrollArea installed, lucide-react installed, lib/utils.ts cn() helper created, dark theme CSS tokens applied in globals.css.
+- Feature 02: Editor Chrome — EditorNavbar (fixed top bar, sidebar toggle, PanelLeftOpen/PanelLeftClose icons) and ProjectSidebar (floating overlay, Tabs: My Projects / Shared, New Project button) created in components/editor/.
 ## In Progress
-- None yet.
+- None.
 ## Next Up
-- Add the next planned feature unit here.
+- Feature 03: Editor canvas and layout page.
 ## Open Questions
 - Add unresolved product or implementation questions here.
 ## Architecture Decisions
